@@ -1,0 +1,18 @@
+# Mamba-OSELM
+
+This repository contains the official implementation of the paper:
+
+**Explainable Online State-Space Residual Learning: A Deployable Framework for Real-Time Air-Quality Forecasting**
+
+## Requirements
+- Python 3.10
+- PyTorch
+- NumPy
+- Pandas
+- scikit-learn
+
+## Usage
+Run the training script:
+
+```bash
+python train.py
